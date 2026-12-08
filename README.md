@@ -88,6 +88,6 @@ Hariyana Vidya Mandir
 
 ---
 
-\<p align="center">   \<i>"Learn continuously. Build thoughtfully. Improve consistently."\</i> \</p>
+"Learn continuously. Build thoughtfully. Improve consistently."
 
-\<p align="center">   ⭐ Thanks for visiting my profile! \</p>
+⭐ Thanks for visiting my profile!
